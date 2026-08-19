@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_credit_account_summary",
+  "source_file": "Data Analysis Code.sas",
+  "source_blob_sha": "a41028bfd17e4d5315fdf709352f6ef6dacaf44d",
+  "source_commit": "e7deb02c1558e6498e953922fd5f26d6ec64a5ae",
+  "notes": "Problem Statement 1 (account-wise aggregate of Credit transactions from Moravia/Prague): sort+merge New_Account/New_Transaction/District, filter CREDIT rows in the target regions, PROC MEANS sum by Account_id. Original reads three .xlsx files via PROC IMPORT from an unreachable personal path (/home/u63391350/Project 3/); replaced with small inline DATALINES matching the same columns/keys. Merge, filter, and PROC MEANS logic are byte-identical to the original."
+}

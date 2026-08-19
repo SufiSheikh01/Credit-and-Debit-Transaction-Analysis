@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T13:07:20.183319Z",
+  "_captured_run_id": "r_a24a984282bf40deb37efcac4fd1277b",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table Midage_Female created.",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable client_id already exists on file WORK.MIDAGE_FEMALE.",
+      "Variable disp_id already exists on file WORK.MIDAGE_FEMALE."
+    ]
+  }
+}

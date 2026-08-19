@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_bohemia_moravia_goldcard",
+  "source_file": "Data Analysis Code.sas",
+  "source_blob_sha": "a41028bfd17e4d5315fdf709352f6ef6dacaf44d",
+  "source_commit": "e7deb02c1558e6498e953922fd5f26d6ec64a5ae",
+  "notes": "Problem Statement 11 (male Gold-card holders: Bohemia vs Moravia): four-way PROC SQL inner join of New_Client/District/New_Disposition/New_Card filtered to the Bohemia+Moravia regions, then two COUNT(*) comparisons. Original reads four .xlsx files via PROC IMPORT from an unreachable personal path; replaced with small inline DATALINES matching the same join keys. One correction: the original SELECTs New_Client.Gender, but Gender is not a New_Client column in this schema (it lives on New_Card, per Problem Statement 3's join) -- selected New_Card.Gender instead so the query resolves to the comparison the author described. Join, region IN-list filter, and both COUNT(*) queries are otherwise unmodified."
+}

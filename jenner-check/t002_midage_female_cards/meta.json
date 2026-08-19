@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_midage_female_cards",
+  "source_file": "Data Analysis Code.sas",
+  "source_blob_sha": "a41028bfd17e4d5315fdf709352f6ef6dacaf44d",
+  "source_commit": "e7deb02c1558e6498e953922fd5f26d6ec64a5ae",
+  "notes": "Problem Statement 3 (count of cards issued to mid-age females): three-way PROC SQL inner join of New_Client/New_Disposition/New_Card, then COUNT(*) filtered to Gender='FEMALE' and Age_levels='MIDDLE AGED'. Original reads three .xlsx files via PROC IMPORT from an unreachable personal path; replaced with small inline DATALINES matching the same join keys. SQL logic is byte-identical to the original. A benign 'Variable already exists' WARNING from the SELECT * over tables sharing join-key column names is expected SAS PROC SQL behavior, not an error."
+}

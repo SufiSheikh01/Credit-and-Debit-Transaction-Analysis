@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_dismax_ksymbol",
+  "source_file": "Data Analysis Code.sas",
+  "source_blob_sha": "a41028bfd17e4d5315fdf709352f6ef6dacaf44d",
+  "source_commit": "e7deb02c1558e6498e953922fd5f26d6ec64a5ae",
+  "notes": "Problem Statement 7 (max money paid per district by payment-order category -- Insurance/Household/Leasing/Loan k_symbol codes): two LEFT JOINs of District/New_Account/Order grouped by k_symbol and District_name, summed and ordered. Original reads three .xlsx files via PROC IMPORT from an unreachable personal path; replaced with small inline DATALINES matching the same join keys. One omission: the original then takes the single top row per k_symbol using the undocumented MONOTONIC() function, which is not part of the published SAS 9.4 language reference, so that row-limiting step is left out here (PROC PRINT of the full Dis_Max aggregate substitutes for it); the join/GROUP BY/ORDER BY SQL that produces Dis_Max is otherwise unmodified."
+}

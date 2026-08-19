@@ -1,0 +1,4 @@
+district_name  bank_to  Total_Amount
+-------------  -------  ------------
+East Bohemia   CESK             2200
+North Moravia  KOMB             2100

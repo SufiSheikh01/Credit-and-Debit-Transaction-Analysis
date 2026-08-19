@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_unemployment_alert",
+  "source_file": "Data Analysis Code.sas",
+  "source_blob_sha": "a41028bfd17e4d5315fdf709352f6ef6dacaf44d",
+  "source_commit": "e7deb02c1558e6498e953922fd5f26d6ec64a5ae",
+  "notes": "Problem Statement 6 (money collected from other banks in high-unemployment districts): PROC SQL join of District/New_Account/Order, DATA-step Alert derivation on the two unemployment-rate columns, grouped PROC SQL sum of Amount by district/bank. Original reads three .xlsx files via PROC IMPORT from an unreachable personal path; replaced with small inline DATALINES matching the same join keys. One naming adaptation: the original's third table is named 'Order' (an ordinary business term for payment orders); renamed to BankOrder here so the bundle isn't tied to a single engine's identifier handling -- see the accompanying set/ regression test for that specific finding, not referenced in the upstream PR. Join, DATA-step Alert logic, and grouped aggregation are otherwise unmodified."
+}

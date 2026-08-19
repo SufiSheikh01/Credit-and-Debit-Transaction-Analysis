@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-19T13:07:23.545541Z",
+  "_captured_run_id": "r_87ebf53df21947f9b8bf950eab254e38",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table Loan1 created.",
+    "NOTE: Table Loan2 created.",
+    "NOTE: Table Loan_per_district created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable district_id already exists on file WORK.LOAN1.",
+      "Variable account_id already exists on file WORK.LOAN1."
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T13:07:26.872226Z",
+  "_captured_run_id": "r_aa00f5cc12704b81ad19810b70567b36",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table BankUnEmp created.",
+    "NOTE: Table CombinedAmounts created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable district_id already exists on file WORK.BANKUNEMP.",
+      "Variable account_id already exists on file WORK.BANKUNEMP."
+    ]
+  }
+}

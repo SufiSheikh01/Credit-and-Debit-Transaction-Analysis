@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_loan_status_recode",
+  "source_file": "Data Analysis Code.sas",
+  "source_blob_sha": "a41028bfd17e4d5315fdf709352f6ef6dacaf44d",
+  "source_commit": "e7deb02c1558e6498e953922fd5f26d6ec64a5ae",
+  "notes": "Problem Statements 8 & 9 (loan-payment status profile in 4 categories, plus the high/low average-salary breakdown): three chained DATA steps recoding Status into Message ('Paid'/'NotPaid'/'Running'/'Debt'), UnEmpNS/UnEmpNF into a High/Low/Unknown Alert, and AverageSalary into HSal/LSal/Unknown, followed by six COUNT(*) breakdowns. Original builds this table (Loan2) from a District/New_Account/Loan PROC SQL join read via PROC IMPORT from an unreachable personal path; here Loan2 is supplied directly as inline DATALINES with the same columns. All DATA-step recode logic and SQL counts are byte-identical to the original."
+}
