@@ -1,0 +1,7 @@
+LoanCount
+---------
+        3
+District_Name  total_loan
+-------------  ----------
+North Moravia       27000
+Prague               8600

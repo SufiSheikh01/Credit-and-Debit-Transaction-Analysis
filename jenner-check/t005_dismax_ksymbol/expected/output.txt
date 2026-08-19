@@ -1,0 +1,9 @@
+
+k_symbol  District_Name  Total_Pay
+--------  -------------  ---------
+LEASING   South Moravia       3000
+POJISTNE  North Moravia       1900
+SIPO      North Moravia       1200
+SIPO      East Bohemia         900
+UVER      Prague              5000
+

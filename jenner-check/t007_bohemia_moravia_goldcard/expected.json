@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T13:07:41.977058Z",
+  "_captured_run_id": "r_8477ee723c4242eeb5147d38ce946b70",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table BohemiaVsMoravia created.",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T13:07:34.331564Z",
+  "_captured_run_id": "r_0ae6c38b9f3249fc9ffe3201864e08c7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Loan2 (6 rows, 6 columns).",
+    "NOTE: Wrote Loan2 (6 rows, 7 columns).",
+    "NOTE: Wrote Loan2 (6 rows, 8 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
